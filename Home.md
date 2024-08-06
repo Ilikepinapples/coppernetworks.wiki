@@ -1,0 +1,20 @@
+Use of the API:
+In your block entity implement: "copperNetworkPowerAPI"
+After that you can use copperNetworkAPI. any of the following:
+
+canConsume(long consumePower) - Returns true if the network contains equal to or greater than the amount of energy being consumed.
+
+canGenerate(long genPower) - Returns true if the network can contain the amount of energy generated.
+
+generate(long genPower) - Generates the amount of power set with no regard of whether or not the network can hold the energy. Recommend putting this in an if statement with canGenerate to ensure the network does not exceed capacity.
+
+consume(long consumePower) - Consumes the amount of power set with no regard of whether or not the network contains enough energy. Recommend putting this in an if statement with canConsume to ensure the network does not consume energy it does not contain.
+
+copperNetworkAPI.setNetworkmaxPower() - Sets the network's power to its maximum, can be used to avoid voiding all of the energy if a large amount is produced that only slightly gets above the energy cap.
+
+Danger Zone:
+These values are the direct variables stored by the blocks that implement the API, don't touch without a good reason:
+
+copperNetworkAPI.networkPower[0] (The network power is stored in a single element array, long story - it has to be for things to work (it's actually a refrence to the variable in the copper networker.))
+
+copperNetworkAPI.networkMaxPower - the max power a network can hold, changing this will not do anything other than break things.
