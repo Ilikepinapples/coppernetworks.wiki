@@ -1,3 +1,6 @@
+adding Copper Networks as a dependency:
+refer to this https://support.modrinth.com/en/articles/8801191-modrinth-maven to set up the modrinth maven in your gradle. add this mod as a dependency with maven.modrinth:copper-networks:*insert version number here*
+
 Use of the API:
 In your block entity implement: "copperNetworkPowerAPI"
 After that you can use copperNetworkAPI. any of the following:
