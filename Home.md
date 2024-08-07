@@ -23,3 +23,5 @@ These values are the direct variables stored by the blocks that implement the AP
 copperNetworkAPI.networkPower[0] (The network power is stored in a single element array, long story - it has to be for things to work (it's actually a refrence to the variable in the copper networker.))
 
 copperNetworkAPI.networkMaxPower - the max power a network can hold, changing this will not do anything other than break things.
+
+Note to self - find out how to javadoc
