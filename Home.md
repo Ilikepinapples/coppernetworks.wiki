@@ -1,6 +1,7 @@
 adding Copper Networks as a dependency:
 
 refer to this https://support.modrinth.com/en/articles/8801191-modrinth-maven to set up the modrinth maven in your gradle. add this mod as a dependency with maven.modrinth:copper-networks:*insert version number here*
+in fabric.mod.json add *"coppernetworks": "*"* in dependencies
 
 Use of the API:
 
