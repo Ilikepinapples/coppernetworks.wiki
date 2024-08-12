@@ -8,6 +8,7 @@ Use of the API:
 In your block entity:
 
 import: 
+
 import entity0.coppernetworks.copperNetworkPowerAPI;
 
 import entity0.coppernetworks.CopperNetworkPowerClass;
