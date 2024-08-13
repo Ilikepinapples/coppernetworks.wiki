@@ -48,4 +48,6 @@ copperNetworkAPI.networkPower[0] (The network power is stored in a single elemen
 
 copperNetworkAPI.networkMaxPower - the max power a network can hold, changing this will not do anything other than break things.
 
+Power recommendations:
+1000 power = 1 unit of power.
 Note to self - find out how to javadoc
