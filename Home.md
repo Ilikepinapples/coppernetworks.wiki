@@ -15,9 +15,10 @@ import entity0.coppernetworks.CopperNetworkPowerClass;
 
 implement: "copperNetworkPowerAPI"
 add:     
+CopperNetworkPowerClass copperPowerInstance = new CopperNetworkPowerClass();
 @Override
 public CopperNetworkPowerClass copperNetworkAPI() {
-   return new CopperNetworkPowerClass();
+   return copperPowerInstance;
 }
 
 After that you can use blockEntity.copperNetworkAPI(). any of the following:
