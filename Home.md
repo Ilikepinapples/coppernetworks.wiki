@@ -14,7 +14,11 @@ import entity0.coppernetworks.copperNetworkPowerAPI;
 import entity0.coppernetworks.CopperNetworkPowerClass;
 
 implement: "copperNetworkPowerAPI"
-add: static CopperNetworkPowerClass copperNetworkAPI = new CopperNetworkPowerClass();
+add:     
+@Override
+public CopperNetworkPowerClass copperNetworkAPI() {
+   return new CopperNetworkPowerClass();
+}
 After that you can use copperNetworkAPI. any of the following:
 
 canConsume(long consumePower) - Returns true if the network contains equal to or greater than the amount of energy being consumed.
