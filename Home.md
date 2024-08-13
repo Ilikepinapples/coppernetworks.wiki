@@ -36,7 +36,7 @@ setNetworkmaxPower() - Sets the network's power to its maximum, can be used to a
 
 PLEASE RUN:
 
-blockEntity.copperNetworkAPI().cleanupNetwork()
+blockEntity.copperNetworkAPI().cleanupNetwork();
 
 After you have finished ALL of the power generation for that tick. 
 
