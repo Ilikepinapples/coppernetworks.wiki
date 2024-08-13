@@ -32,7 +32,14 @@ generate(long genPower) - Generates the amount of power set with no regard of wh
 
 consume(long consumePower) - Consumes the amount of power set with no regard of whether or not the network contains enough energy. Recommend putting this in an if statement with canConsume to ensure the network does not consume energy it does not contain.
 
-copperNetworkAPI.setNetworkmaxPower() - Sets the network's power to its maximum, can be used to avoid voiding all of the energy if a large amount is produced that only slightly gets above the energy cap.
+setNetworkmaxPower() - Sets the network's power to its maximum, can be used to avoid voiding all of the energy if a large amount is produced that only slightly gets above the energy cap.
+
+PLEASE RUN:
+
+blockEntity.copperNetworkAPI().cleanupNetwork()
+
+After you have finished ALL of the power generation for that tick. 
+
 
 Danger Zone:
 These values are the direct variables stored by the blocks that implement the API, don't touch without a good reason:
