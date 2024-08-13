@@ -38,7 +38,7 @@ PLEASE RUN:
 
 blockEntity.copperNetworkAPI().cleanupNetwork();
 
-After you have finished ALL of the power generation for that tick. 
+After you have finished ALL of the power generation for the tick. 
 
 
 Danger Zone:
