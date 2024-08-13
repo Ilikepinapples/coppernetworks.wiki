@@ -16,6 +16,7 @@ import entity0.coppernetworks.CopperNetworkPowerClass;
 implement: "copperNetworkPowerAPI"
 add:     
 CopperNetworkPowerClass copperPowerInstance = new CopperNetworkPowerClass();
+
 @Override
 public CopperNetworkPowerClass copperNetworkAPI() {
    return copperPowerInstance;
