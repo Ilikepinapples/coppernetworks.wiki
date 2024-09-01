@@ -42,11 +42,10 @@ After you have finished ALL of the power generation for the tick.
 
 
 Danger Zone:
-These values are the direct variables stored by the blocks that implement the API, don't touch without a good reason:
+These values are variables stored by the API andcould break things if modified, don't touch without a good reason:
 
-copperNetworkAPI.networkPower[0] (The network power is stored in a single element array, long story - it has to be for things to work (it's actually a refrence to the variable in the copper networker.))
-
-copperNetworkAPI.networkMaxPower - the max power a network can hold, changing this will not do anything other than break things.
+NetworkerClass.getPower(id) - gets the power of a network
+getNetworkMaxPower(id) - the max power a network can hold.
 
 Power recommendations:
 10,000 power = 1 unit of power.
