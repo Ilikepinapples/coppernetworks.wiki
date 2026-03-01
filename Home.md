@@ -7,7 +7,7 @@ in fabric.mod.json add ("coppernetworks": "*") *excluding the brackets* in depen
 
 # **Use of the API:**
 
-## For Storage:
+### For Storage:
 import entity0.coppernetworks.API.CopperStorageAPI;
 and then implement CopperStorageAPI
 then simply define the storage capacity of the storage by returning it from the getstoragevalue method that the interface requires.
