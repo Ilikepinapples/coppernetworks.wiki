@@ -1,4 +1,4 @@
-adding Copper Networks as a dependency:
+# adding Copper Networks as a dependency:
 
 refer to this https://support.modrinth.com/en/articles/8801191-modrinth-maven to set up the modrinth maven in your gradle. add this mod as a dependency with maven.modrinth:copper-networks:*insert version number here*
 in fabric.mod.json add ("coppernetworks": "*") *excluding the brackets* in dependencies
@@ -7,14 +7,14 @@ in fabric.mod.json add ("coppernetworks": "*") *excluding the brackets* in depen
 
 # **Use of the API:**
 
-For Storage:
+## For Storage:
 import entity0.coppernetworks.API.CopperStorageAPI;
 and then implement CopperStorageAPI
 then simply define the storage capacity of the storage by returning it from the getstoragevalue method that the interface requires.
 
 ***
 
-For Powered Blocks:
+## For Powered Blocks:
 import entity0.coppernetworks.API.CopperPowerAPI;
 and then implement CopperPowerAPI
 this will require you to implement methods to save network values and get network values to the blockentity, these values **need to be persistent** and can be null indicating that there is no connected network (this also needs to be saved) handle this in whatever way you want.
@@ -44,7 +44,7 @@ removes power from network whether it should or not
 
 ***
 
-For items:
+## For items:
 
 import entity0.coppernetworks.API.ItemCopperPowerAPI;
 and then implement ItemCopperPowerAPI
