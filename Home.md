@@ -7,8 +7,6 @@ in fabric.mod.json add ("coppernetworks": "*") *excluding the brackets* in depen
 
 # **Use of the API:**
 
-***
-
 For Storage:
 import entity0.coppernetworks.API.CopperStorageAPI;
 and then implement CopperStorageAPI
