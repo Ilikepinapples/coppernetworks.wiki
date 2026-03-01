@@ -14,7 +14,7 @@ then simply define the storage capacity of the storage by returning it from the 
 
 ***
 
-## For Powered Blocks:
+### For Powered Blocks:
 import entity0.coppernetworks.API.CopperPowerAPI;
 and then implement CopperPowerAPI
 this will require you to implement methods to save network values and get network values to the blockentity, these values **need to be persistent** and can be null indicating that there is no connected network (this also needs to be saved) handle this in whatever way you want.
@@ -44,7 +44,7 @@ removes power from network whether it should or not
 
 ***
 
-## For items:
+### For items:
 
 import entity0.coppernetworks.API.ItemCopperPowerAPI;
 and then implement ItemCopperPowerAPI
@@ -73,6 +73,6 @@ consume(MinecraftServer server, Long power, BlockPos posoftheitem, ServerWorld w
 removes power from network whether it should or not
 
 ***
-Power recommendations:
+### Power recommendations:
 500 power = 1 unit of power.
 Note to self - javadoc this
