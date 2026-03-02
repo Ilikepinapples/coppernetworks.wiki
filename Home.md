@@ -17,7 +17,7 @@ then simply define the storage capacity of the storage by returning it from the 
 ### For Powered Blocks:
 import entity0.coppernetworks.API.CopperPowerAPI;
 and then implement CopperPowerAPI
-this will require you to implement methods to save network values and get network values to the blockentity, these values **need to be persistent** and can be null indicating that there is no connected network (this also needs to be saved) handle this in whatever way you want.
+this will require you to implement methods to save network values and get network values to the blockentity, these values **need to be persistent** and **can be null** (there's an example of how to handle this at the bottom of this page) indicating that there is no connected network (this also needs to be saved) handle this in whatever way you want.
 
 Methods provided by the API:
 the server object can be gotten from the serverworld object
@@ -76,3 +76,27 @@ removes power from network whether it should or not
 ### Power recommendations:
 500 power = 1 unit of power.
 Note to self - javadoc this
+
+An example for saving UUIDs in the powered block:
+
+   >  @Override
+>     protected void readNbt(NbtCompound nbt, RegistryWrapper.WrapperLookup registryLookup) {
+>         boolean readvalid = nbt.getBoolean("isvalid");
+>         UUID readnbt = nbt.getUuid("netUUID");
+>         if (readvalid) {
+>             uuid = readnbt;
+>         } else {
+>             uuid = null;
+>         }
+>     }
+
+>     @Override
+>     protected void writeNbt(NbtCompound nbt, RegistryWrapper.WrapperLookup registryLookup) {
+>         if (null != uuid) {
+>             nbt.putBoolean("isvalid", true);
+>             nbt.putUuid("netUUID", uuid);
+>         } else {
+>             nbt.putBoolean("isvalid", false);
+>             nbt.putUuid("netUUID", UUID.randomUUID());
+>         }
+>     }
