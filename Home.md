@@ -16,6 +16,8 @@ then simply define the storage capacity of the storage by returning it from the 
 
 ### For Powered Blocks:
 ****Make sure this does not run on the client by putting all logic which uses this api in an if (!world.isclient) {} block.****
+
+
 import entity0.coppernetworks.API.CopperPowerAPI;
 and then implement CopperPowerAPI
 this will require you to implement methods to save network values and get network values to the blockentity, these values **need to be persistent** and **can be null** (there's an example of how to handle this at the bottom of this page) indicating that there is no connected network (this also needs to be saved) handle this in whatever way you want.
